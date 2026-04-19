@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | JP Insurance Services</title>
+    <meta name="description" content="Contact JP Insurance in Nagercoil for premium Health, Motor, and Life insurance policies.">
+    <meta name="keywords" content="Insurance Nagercoil, Contact JP Insurance, Health Insurance Agent Nagercoil, Motor Insurance Agent Nagercoil">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="reveal">
+    <!-- Laundex Style Navbar -->
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;"><span class="logo-text">JP <span style="font-weight:400;">Insurance</span></span></a>
+            </div>
+            <ul class="nav-links-pill">
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html">Services</a></li>
+                <li><a href="claims.html">Claims</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" title="Toggle Dark/Light Mode" style="background:none; border:none; color:var(--primary); font-size: 1.25rem; cursor:pointer; margin-right: 8px; transition: color 0.3s;"><i class="fas fa-moon"></i></button>
+                <a href="contact.html" class="btn-launch">Enquire Now</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="contact-hero reveal">
+            <h1>Get in Touch</h1>
+            <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+        </section>
+
+        <section class="contact-grid reveal delay-1">
+            <!-- Form Section -->
+            <div class="contact-form-card">
+                <form onsubmit="submitToWhatsApp(event, 'General Contact')">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="6" placeholder="How can we help you?"></textarea>
+                    </div>
+                    <button type="submit" class="btn-launch" style="width:100%; height:50px;">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Info Section -->
+            <div class="contact-info-list">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <h4>Visit Us</h4>
+                        <p>1-88(1) Grace cottage, South Thamaraikulam,<br>Kanyakumari - 629701, Tamil Nadu, India</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-text">
+                        <h4>Call Us</h4>
+                        <p>+91 9442451140</p>
+                        <p>+91 94424... (Direct Line)</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h4>Email Us</h4>
+                        <p>jaslinepharus@yahoo.in</p>
+                        <p>jpharus@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Embed -->
+        <section class="reveal delay-2" style="padding-bottom:100px;">
+            <div style="border-radius:24px; overflow:hidden; border:1px solid var(--border); height:400px;">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15797.106411508212!2d77.52538965541991!3d8.081195600000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04ed3807204121%3A0x8979fc61a7a0b12!2sSouth%20Thamaraikulam%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1713532200000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: var(--card-bg); padding: 80px 0 32px; border-top: 1px solid var(--border);">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 style="margin-bottom:20px; font-weight:800; font-size:1.5rem; letter-spacing:-0.03em;">JP <span style="color:var(--accent);">Insurance</span></h3>
+                    <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.6; max-width:300px;">Nagercoil's premier insurance brokerage. We provide tailor-made risk management and protection for families and businesses.</p>
+                    <div style="display:flex; gap:16px; margin-top:24px;">
+                        <a href="#" style="color:var(--text-muted); font-size:1.2rem; transition:color 0.3s;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color:var(--text-muted); font-size:1.2rem; transition:color 0.3s;"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/919442451140" style="color:var(--text-muted); font-size:1.2rem; transition:color 0.3s;" target="_blank" title="Message on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 style="font-size:1rem; margin-bottom:24px;">Services</h4>
+                    <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:16px;">
+                        <li><a href="motor-insurance.html" class="footer-link">Motor Insurance</a></li>
+                        <li><a href="health-insurance.html" class="footer-link">Health Insurance</a></li>
+                        <li><a href="contact.html" class="footer-link">Life Insurance</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="font-size:1rem; margin-bottom:24px;">Company</h4>
+                    <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:16px;">
+                        <li><a href="about.html" class="footer-link">Our Story</a></li>
+                        <li><a href="claims.html" class="footer-link">Claims Guide</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="font-size:1rem; margin-bottom:24px;">Reach Us</h4>
+                    <ul style="list-style:none; padding:0; display:flex; flex-direction:column; gap:16px;">
+                        <li style="display:flex; gap:12px; align-items:start;">
+                            <i class="fas fa-map-marker-alt" style="color:var(--accent); margin-top:4px;"></i>
+                            <span style="color:var(--text-muted); font-size:0.9rem; line-height:1.5;">1-88(1) Grace cottage,<br>South Thamaraikulam,<br>Kanyakumari - 629701</span>
+                        </li>
+                        <li style="display:flex; gap:12px; align-items:center;">
+                            <i class="fas fa-phone-alt" style="color:var(--accent);"></i>
+                            <a href="tel:+919442451140" style="text-decoration:none; color:var(--primary); font-size:0.9rem; font-weight:600;">+91 9442451140</a>
+                        </li>
+                        <li style="display:flex; gap:12px; align-items:center;">
+                            <i class="fas fa-envelope" style="color:var(--accent);"></i>
+                            <a href="mailto:jpharus@gmail.com" class="footer-link">jpharus@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="border-top: 1px solid var(--border); padding-top: 32px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+                <p style="color:var(--text-muted); font-size:0.875rem; margin:0;">&copy; 2026 JP Insurance Services. All rights reserved.</p>
+                <div style="display:flex; gap:24px;">
+                    <a href="#" class="footer-link" style="font-size:0.875rem;">Privacy Policy</a>
+                    <a href="#" class="footer-link" style="font-size:0.875rem;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919442451140" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

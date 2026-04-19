@@ -1,0 +1,17 @@
+{
+  "name": "jp-insurance-services",
+  "version": "1.0.0",
+  "description": "Professional website for JP Insurance Services, Nagercoil",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y serve ."
+  },
+  "keywords": [
+    "insurance",
+    "nagercoil",
+    "tamil-nadu"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
