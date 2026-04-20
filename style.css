@@ -108,6 +108,17 @@ body {
     font-weight: 500;
 }
 
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--primary);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: var(--transition);
+    z-index: 1001;
+}
+
 .btn-launch {
     background: var(--primary);
     color: var(--background);
@@ -464,7 +475,37 @@ h4 {
     .navbar .container {
         padding: 0 16px;
     }
-    .nav-links-pill { display: none; }
+    
+    .menu-btn { display: flex; }
+    
+    .nav-links-pill { 
+        display: flex;
+        position: fixed;
+        top: -100vh;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: var(--navbar-bg);
+        backdrop-filter: blur(20px);
+        border-radius: 0;
+        z-index: 999;
+        transition: top 0.4s ease;
+        gap: 32px;
+        border: none;
+    }
+    
+    .nav-links-pill.active {
+        top: 0;
+    }
+
+    .nav-links-pill a {
+        font-size: 1.5rem;
+        padding: 12px 32px;
+    }
+
     .contact-grid { grid-template-columns: 1fr; gap: 40px; }
     
     /* Hero Scaling Fix */
@@ -478,6 +519,7 @@ h4 {
     h2 { font-size: 2.25rem; }
     .footer-grid { grid-template-columns: 1fr; gap: 48px; }
     .services-grid { grid-template-columns: 1fr; }
+    .proprietor-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
 }
 
 /* Floating WhatsApp Button */
